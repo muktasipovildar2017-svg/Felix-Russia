@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Felix Russia",
+    "ip": "188.127.241.74",
+    "port": 1133,
+    "online": 1,
+    "maxonline": 1000,
+    "color": "#FF0000"
+  }
+]
